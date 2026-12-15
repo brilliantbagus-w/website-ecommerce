@@ -1,0 +1,11 @@
+Options -Indexes
+RewriteEngine On
+
+# Serve static assets from /public cleanly on XAMPP
+RewriteRule ^(css|js|images)/(.*)$ public/$1/$2 [L]
+RewriteRule ^favicon\.svg$ public/favicon.svg [L]
+
+# Route all other requests to root index.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php [QSA,L]

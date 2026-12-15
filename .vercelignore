@@ -1,0 +1,8 @@
+.git
+.vercel
+.DS_Store
+Thumbs.db
+README.md
+.htaccess
+router.php
+index.php
